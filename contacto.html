@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoMarket | Productos orgánicos</title>
+
+    <!-- Google fonts (Montserret) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet"/>
+
+    <!-- Bootstrap frameworks -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+
+    
+    <link rel="stylesheet" href="assets/css/style.css"/>
+    <link rel="icon" href="assets/img/logo.png" type="image/png">
+</head>
+
+<body>
+
+<!-- logo -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-success-subtle fixed-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand fw-bold text-success fs-2" href="index.html">
+                <img src="assets/img/logo.png" alt="logo_EcoMarket" width="60" class="me-3">
+                EcoMarket
+            </a>
+<!-- icono hamburgesa - adapatacion movil -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">Productos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="acercaDe.html">Acerca de</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="carrito.html">
+                            <i class="bi bi-cart"></i>
+                            <span id="cart-count" class="badge bg-danger">0</span>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+<!-- fin -->
+    <section class="seccion">
+        <div class="contenedor">
+            <div class="grid-caracteristicas">
+                <div>
+                    <h2 class="titulo-seccion" style="text-align: left;">Contáctanos</h2>
+                    <p style="font-size: 1.1rem; color: var(--secondary); margin-bottom: 2rem;">Estamos aquí para ayudarte con cualquier consulta</p>
+                    <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <i class="bi bi-telephone-fill text-success" style="font-size: 1.5rem;"></i>
+                            <div>
+                                <strong>Teléfono</strong><br>
+                                <a href="tel:+51989888777" style="color: var(--primary); text-decoration: none;">+51 989 888 777</a>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <i class="bi bi-geo-alt-fill text-success" style="font-size: 1.5rem;"></i>
+                            <div>
+                                <strong>Dirección</strong><br>
+                                Av. Alfonso Ugarte, Tarapoto, Perú
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <i class="bi bi-clock-fill text-success" style="font-size: 1.5rem;"></i>
+                            <div>
+                                <strong>Horario</strong><br>
+                                Lun - Sáb: 8:00 AM - 8:00 PM
+                            </div>
+                        </div>
+                    </div>
+                    <p style="margin-top: 2rem; font-style: italic; color: var(--secondary);">Completa el formulario y te responderemos en 24 horas</p>
+                </div>
+                <div>
+                    <form id="contact-form" class="formulario-contacto">
+                        <div class="grupo-formulario">
+                            <label class="etiqueta-formulario">Nombre Completo *</label>
+                            <input type="text" placeholder="Juan Pérez" class="control-formulario" required>
+                        </div>
+                        <div class="grupo-formulario">
+                            <label class="etiqueta-formulario">Correo Electrónico *</label>
+                            <input type="email" placeholder="ian@gmail.com" class="control-formulario" required>
+                        </div>
+                        <div class="grupo-formulario">
+                            <label class="etiqueta-formulario">Teléfono</label>
+                            <input type="tel" placeholder="+51 989 543 234" class="control-formulario">
+                        </div>
+                        <div class="grupo-formulario">
+                            <label class="etiqueta-formulario">Asunto *</label>
+                            <input type="text" placeholder="hola..." class="control-formulario" required>
+                        </div>
+                        <div class="grupo-formulario">
+                            <label class="etiqueta-formulario">Mensaje *</label>
+                            <textarea class="control-formulario" rows="4" maxlength="700" placeholder="Escribe tu mensaje..." required></textarea>
+                        </div>
+                        <button type="submit" class="boton boton-primero" style="width: 100%;">Enviar</button>
+                        <div id="form-message" style="margin-top: 1rem;"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion-mapa">
+        <div class="contenedor">
+            <h3 class="titulo-mapa">Encuéntranos</h3>
+            <div class="contenedor-mapa">
+                <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.4547896843846!2d-76.37278192499948!3d-6.485636993513788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91ba411e8c5c4e8f%3A0x6c5c0e1e7e7e7e7e!2sAv.%20Alfonso%20Ugarte%2C%20Tarapoto!5e0!3m2!1ses!2spe!4v1234567890123!5m2!1ses!2spe" 
+                width="100%" 
+                height="450" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="grid-footer">
+                <div class="info-footer">
+                    <p class="mb-1">EcoMarket</p>
+                    <p class="small mb-0">Tu tienda de confianza para productos orgánicos de la más alta calidad.</p>
+                </div>
+                <div class="contacto-footer">
+                    <p class="mb-1"><a href="mailto:info@ecomarket.com">info@ecomarket.com</a></p>
+                    <p class="mb-0">+51 989 888 777 | Av. Alfonso Ugarte, Tarapoto - Perú</p>
+                </div>
+            </div>
+            <hr>
+            <p style="text-align: center;" class="small">&copy; 2025 EcoMarket - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('form-message').innerHTML = '<div style="background: var(--success); color: white; padding: 1rem; border-radius: 0.375rem;">¡Mensaje enviado con éxito! Te responderemos dentro de 24-48 horas.</div>';
+            this.reset();
+        });
+    </script>
+</html>
